@@ -9,10 +9,10 @@ Fast interactions. Clear status logic. No unnecessary friction.
 
 ## 📥 Download
 
-[![Download Beta](https://img.shields.io/badge/Download-Beta-004A05?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wabbo-hundeluft/settle/releases)
+[![beta](https://img.shields.io/badge/Download-004A05?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wabbo-hundeluft/settle/releases)
 
 
-Get the latest beta version on GitHub.
+Get the latest version on GitHub.
 
 
 ---
