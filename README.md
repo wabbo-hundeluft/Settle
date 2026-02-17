@@ -11,7 +11,9 @@ Fast interactions. Clear status logic. No unnecessary friction.
 
 [![Download Beta](https://img.shields.io/badge/Download-Beta-004A05?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wabbo-hundeluft/settle/releases)
 
+
 Get the latest beta version on GitHub.
+
 
 ---
 
@@ -35,12 +37,13 @@ Built to be used daily.
 
 ## 📸 Screenshots
 
-![Startscreen](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105630.png)  
-![Add Expense](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105638.png)  
-![Statistics](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105641.png)  
-![Statistics Duplicate](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105641.png)  
-![Add Person / Popup](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105645.png)
+| | |
+|---|---|
+| ![Startscreen](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105630.png) | ![Add Expense](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105638.png) |
+| ![Statistics](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105641.png) | ![Add Person / Popup](https://github.com/wabbo-hundeluft/Settle/blob/main/Screenshot_20260217-105645.png) |
+
+
 
 ---
 
-Settle — because small amounts add up.
+© 2026 
