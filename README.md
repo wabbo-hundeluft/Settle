@@ -22,8 +22,7 @@ Get the latest version on GitHub.
 - Track outstanding and personal expenses separately  
 - Tap-to-toggle status (Outstanding ↔ Settled)  
 - Live balance updates  
-- Material 3 design  
-- Multilingual support (DE, EN, FR, ES)
+- Clean Design 
 
 ---
 
