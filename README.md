@@ -22,7 +22,8 @@ Get the latest version on GitHub.
 - Track outstanding and personal expenses separately  
 - Tap-to-toggle status (Outstanding ↔ Settled)  
 - Live balance updates  
-- Clean Design 
+- Clean Design
+- Available in German, English, Italian, French and Spanish
 
 ---
 
